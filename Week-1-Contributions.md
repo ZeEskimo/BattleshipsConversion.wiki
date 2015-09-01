@@ -50,7 +50,8 @@ There is a saying *"It doesn't matter what the standards are, as long as you hav
  - contributors.txt
  - README.md
 
-**4. Comments on Documentation of the project ** from Jaxon
+**4. Comments on Documentation of the project ** from Jaxon.
+
 It looks like that the whole project is highly documented throughout all the modules.
 We should be able to intrepret most of the code via the comment section in each member.
 
