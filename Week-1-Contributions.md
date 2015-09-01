@@ -18,4 +18,36 @@ There is a saying *"It doesn't matter what the standards are, as long as you hav
 
 ***CSharp Coding Standards.doc*** and ***VB NET Coding Standards.doc*** already upload to the Google Drive.
 
+**3. List of files and descriptions
+ - Bin
+  * Compiled code and resources
+ - Lib
+  * Third party libraries including cygpath, SwinGame, godly plus mac and win appropriate libraries.
+ - Resources
+  * animations
+  	* Files for startup splash screen
+  * bundles
+  * fonts
+  	* Font files for text throughout the game
+  * images
+  	* All related images for main menu, game screen, ships, splashback and more.
+  * panels
+  	* Txt file that defines the location of the images and game icons.
+  * sounds
+  	* Music files and sound effects
+  * highscores.txt
+  * SwinGame.ico
+
+ - src
+ 	* All Classes related to Battleships
+ - tmp
+ 	*yes.
+ - build.sh
+ 	* builds program
+ - clean.sh
+ - run.sh
+ 	* runs the Battleship Program
+ - contributors.txt
+ - README.md
+
 _**End wiki.**_
