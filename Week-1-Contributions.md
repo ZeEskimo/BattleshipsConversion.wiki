@@ -60,20 +60,19 @@ We should be able to intrepret most of the code via the comment section in each 
 **5. Functional Issues in Battleships Game ** from Vik <Enter>
 
 1.Arrow Keys <Enter>
-
-**The arrow keys to move the ships do not work properly. **
-The right arrow should move the Ship selected towards the intended direction.
+The arrow keys to move the ships do not work properly. 
+The right arrow should move the Ship selected towards the intended direction. <Enter>
 2. Moving Ships
-One is unable to move the battleships on the desired 
+One is unable to move the battleships on the desired <Enter> 
 coordinates while setting up the board.
-3. High Scores
+3. High Scores <Enter>
 High score cannot be more than 85.
-4. Coordinates
-The coordinates are misleading. [4, 4] in the 
+4. Coordinates <Enter>
+The coordinates are misleading. [4, 4] in the <Enter> 
 comments does not make sense in the game.
-5. Number of shots
-The number of shots in the game are not accurate. 
-When one clicks on the same block again, 
-it should not increment the shots. 
+5. Number of shots <Enter>
+The number of shots in the game are not accurate. <Enter>
+When one clicks on the same block again, <Enter>
+it should not increment the shots. <Enter>
 
 _**End wiki.**_
