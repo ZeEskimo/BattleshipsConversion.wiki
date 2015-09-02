@@ -11,6 +11,9 @@ _Team members please place your contributions below._
 - Octopus .NET Translator
 - varycode
 - vbconversions
+- Telerik (http://converter.telerik.com/)
+- Carlosag (http://www.carlosag.net/tools/codetranslator/)
+- DotnetSpiders (http://www.dotnetspider.com/convert/Vb-To-Csharp.aspx)
 
 **2.	Investigate Coding standards for the conversion project.**
 
