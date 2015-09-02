@@ -57,7 +57,7 @@ We should be able to intrepret most of the code via the comment section in each 
 
 "Jaxon"
 
-**5. Functional Issues in Battleships Game ** from Vik <Enter>
+**5. Functional Issues in Battleships Game ** from Vik 
 
 1.Arrow Keys 
 The arrow keys to move the ships do not work properly. 
