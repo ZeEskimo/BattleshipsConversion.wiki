@@ -59,7 +59,7 @@ We should be able to intrepret most of the code via the comment section in each 
 
 **5. Functional Issues in Battleships Game ** from Vik <Enter>
 
-1.Arrow Keys <Enter>
+1.Arrow Keys 
 The arrow keys to move the ships do not work properly. 
 The right arrow should move the Ship selected towards the intended direction. <Enter>
 
